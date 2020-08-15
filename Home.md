@@ -2,4 +2,5 @@ Welcome to the DUMPLOAD wiki!
 
 
 
-[Go Code](https://github.com/RobertArtigas/DumpLoad)
+[Code](https://github.com/RobertArtigas/DumpLoad)
+[Main](https://github.com/RobertArtigas)
