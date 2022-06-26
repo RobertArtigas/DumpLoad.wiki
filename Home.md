@@ -51,7 +51,7 @@ Where there's only God and pain?<br/>
 They warn us of the lie<br/>
 With a mournful battle cry<br/>
 Of the reckoning at hand<br/>
-As we reach the edge of man
+As we reach the edge of man<br/>
 And make our final stand<br/>
 There's nowhere left to pray<br/>
 Where there's only God and pain<br/>
