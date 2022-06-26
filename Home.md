@@ -31,10 +31,10 @@ And the devil comes to feast<br/>
 And we sink in mortal sand<br/>
 On the road to the edge of man<br/>
 <br/>
-Who will be the last to die<br/>
-In a land where empires cry?<br/>
-Who will be the last to remain<br/>
-Where there's only God and pain?<br/>
+Who will be the last to die?<br/>
+In a land where empires cry<br/>
+Who will be the last to remain?<br/>
+Where there's only God and pain<br/>
 <br/>
 There's nothing more brave<br/>
 Than those voices from the grave<br/>
@@ -43,10 +43,10 @@ Only they will never lie<br/>
 About the reason that we stand<br/>
 On the road to the edge of man<br/>
 <br/>
-Who will be the last to die<br/>
-In a land where empires cry?<br/>
-Who will be the last to remain<br/>
-Where there's only God and pain?<br/>
+Who will be the last to die?<br/>
+In a land where empires cry<br/>
+Who will be the last to remain?<br/>
+Where there's only God and pain<br/>
 <br/>
 They warn us of the lie<br/>
 With a mournful battle cry<br/>
