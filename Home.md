@@ -12,3 +12,49 @@ _Robert A. Heinlein_
 [Wiki](https://github.com/RobertArtigas/DumpLoad/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+**Everybody Cries - Rita Wilson**
+<br/><br/>
+Everybody cries<br/>
+Everybody dies<br/>
+It's the truth that makes us one<br/>
+It's the center of our sun<br/>
+As we take the lonely path<br/>
+On the road to the edge of man<br/>
+Beneath the darkening sky<br/>
+We curse and wonder why<br/>
+<br/>
+As fear wakes up the beast<br/>
+And the devil comes to feast<br/>
+And we sink in mortal sand<br/>
+On the road to the edge of man<br/>
+<br/>
+Who will be the last to die<br/>
+In a land where empires cry?<br/>
+Who will be the last to remain<br/>
+Where there's only God and pain?<br/>
+<br/>
+There's nothing more brave<br/>
+Than those voices from the grave<br/>
+Only they can tell us why<br/>
+Only they will never lie<br/>
+About the reason that we stand<br/>
+On the road to the edge of man<br/>
+<br/>
+Who will be the last to die<br/>
+In a land where empires cry?<br/>
+Who will be the last to remain<br/>
+Where there's only God and pain?<br/>
+<br/>
+They warn us of the lie<br/>
+With a mournful battle cry<br/>
+Of the reckoning at hand<br/>
+As we reach the edge of man
+And make our final stand<br/>
+There's nowhere left to pray<br/>
+Where there's only God and pain<br/>
+Where there's only God<br/>
+<br/>
+##
