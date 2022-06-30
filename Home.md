@@ -23,9 +23,9 @@ It's the truth that makes us one<br/>
 It's the center of our sun<br/>
 As we take the lonely path<br/>
 On the road to the edge of man<br/>
+<br/>
 Beneath the darkening sky<br/>
 We curse and wonder why<br/>
-<br/>
 As fear wakes up the beast<br/>
 And the devil comes to feast<br/>
 And we sink in mortal sand<br/>
