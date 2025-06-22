@@ -1,6 +1,14 @@
 Welcome to the DUMPLOAD wiki!
 
-Dump and Load CSV files...
+Dump and Load CSV files is a very old template that was supposed to be used for backup and restore when backup services did not exist and disk space was rather expensive. It would back up and restore ISAM files to CSV comma-delimited files. Small simple systems. The CSV files could be used by the corporate accountant types. All was automated, so there would not be any excuses to avoid regular backups.
+
+Somewhat soon after this got built, disk space got cheap, backup services flourished, and most folks went to some form of SQL backend. While it was very useful, I forgot about it. It still got used on occasion for some SQL conversions, created the CSV to use by the backend utilities to read the data into the backend, mostly it got forgotten.
+
+Until I got an e-mail from an individual that was using it for exactly the purpose it was designed. While the documentation was on the template, there was not really any visual documentation or installer. So I built an installer and started the wiki documentation.
+
+Reminded me that growth happens. From nothing, to simple, to complex, to automated. 
+
+This set of templates not only generates simple programs, it can also generate the code and button templates for the generated programs. And while those techniques can be a double edge sword, they can be useful in the correct context.
 
 
 ## Main Template
