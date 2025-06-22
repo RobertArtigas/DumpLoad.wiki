@@ -6,6 +6,17 @@ Dump and Load CSV files...
 ## Main Template
 
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_001.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_002.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_003.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_004.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_005.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_006.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_007.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_008.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_009.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
 
 ## Generator Template
 
