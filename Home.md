@@ -15,16 +15,21 @@ Dump and Load CSV files...
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_008.png)
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_009.png)
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
-![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
-![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_010.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_011.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_012.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_013.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_014.png)
 
 ## Generator Template
 
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GENERATOR_001.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GENERATOR_002.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GENERATOR_003.png)
 
 ## Group Template
 
 ![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GROUP_001.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GROUP_002.png)
 
 ##
 
