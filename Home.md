@@ -3,13 +3,15 @@ Welcome to the DUMPLOAD wiki!
 Dump and Load CSV files...
 
 
-## Documentation
+## Main Template
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A10.png)
 
-## Templates List
+## Generator Template
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A11.png)
+
+## Group Template
 
 ##
 
