@@ -9,9 +9,11 @@ Dump and Load CSV files...
 
 ## Generator Template
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A11.png)
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GENERATOR_001.png)
 
 ## Group Template
+
+![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_GROUP_001.png)
 
 ##
 
